@@ -6,6 +6,11 @@
 
 # Paramify's FedRAMP 20x Phase One Pilot Final Submission
 
+> [!IMPORTANT]
+> **Do you want to automate FedRAMP 20x evidence collection?** Use [paramify/paramify-fetchers](https://github.com/paramify/paramify-fetchers). It is our open-source tool that collects evidence for FedRAMP 20x KSIs from AWS, Azure, GCP, Okta, Wiz and more.
+>
+> The scripts in [`/evidence`](./evidence) are a selection from our Phase One pilot submission. We keep them here for reference.
+
 ## Paramify Overview
 
 The **Paramify Cloud** (Paramify) is a software platform that automates risk management processes – including compliance planning, solution implementation, gap assessments, and continuous reporting – for cloud service providers, government agencies, and members of the Defense Industrial Base (DIB). Trusted by leading CSPs like Adobe, Cisco, Trellix, Palo Alto Networks, and Flock Safety.
